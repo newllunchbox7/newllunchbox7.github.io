@@ -34,3 +34,6 @@ __________list of crap i need to fix__________
     get better gameplay lmao)
    
  * ~~add note on openSuSE and Fedora linux for USC building~~
+   
+ * make links actually visible
+    
